@@ -26,7 +26,7 @@ CERTIFICACIONES.
 
 
 [ver certificado] (./ 
-fundamento.pdf
+fundamentos.pdf
 )
 
 
