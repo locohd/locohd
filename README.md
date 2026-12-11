@@ -21,13 +21,15 @@ Cisco Networking Academy
 
 <img src="./python-essentials-1.1.png" alt="Insignia de Python Essentials 1 de Cisco" width="120">
 
-CERTIFICACIONES.
 
 
+##Fundamentos de inteligencia artificial
 
-[ver certificado] (./ 
-fundamentos.pdf
-)
+**Fundación Carlos Slim – Capacítate para el Empleo**
+
+**Duración:** 67 horas
+
+<img src="./fundamentos-inteligencia-artificial.png" width="500" alt="Certificado de Fundamentos de inteligencia artificial">
 
 
 
