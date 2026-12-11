@@ -31,7 +31,7 @@ Cisco Networking Academy
 
 **Duración:** 67 horas
 
-<img src="./fundamentos-inteligencia-artificial.png" alt="IA" width"120">
+![Certificado de Fundamentos de Inteligencia Artificial](./fundamentos-inteligencia-artificial.png)
 
 
 
