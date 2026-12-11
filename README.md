@@ -23,13 +23,16 @@ Cisco Networking Academy
 
 
 
-##Fundamentos de inteligencia artificial
+## Certificaciones
 
-**Fundación Carlos Slim – Capacítate para el Empleo**
+###  Fundamentos de inteligencia artificial
+
+**Institución:** Fundación Carlos Slim – Capacítate para el Empleo
 
 **Duración:** 67 horas
 
-<img src="./fundamentos-inteligencia-artificial.png" width="500" alt="Certificado de Fundamentos de inteligencia artificial">
+![Certificado de Fundamentos de Inteligencia Artificial](fundamentos-inteligencia-artificial.png)
+
 
 
 
